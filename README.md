@@ -38,3 +38,7 @@ Character source: https://www.marvel.com/characters/doctor-doom-victor-von-doom
 The interactive procedural full-body model in src/Doom.tsx is a stylized fan interpretation with a green hood, faceted metal mask, mouth grille, cloak and clasp chain. It is not an official or screen-accurate movie asset. Animation respects reduced-motion preferences and can be paused. If WebGL is unavailable, a text fallback is shown. Cast grouping is editorial. Search, filters and countdown run entirely in the browser; content updates are manual.
 
 Google Fonts are optional; local fallback fonts are configured. All characters and trademarks belong to Marvel and their respective owners. This project is not affiliated with Marvel or Disney.
+
+---
+
+Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
